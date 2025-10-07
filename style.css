@@ -1,32 +1,126 @@
-.fire {
-    background-color: red;
-    border-color: red;
-}
-
-.fire:hover {
-    background-color: rgb(156, 0, 0);
-}
-
 .normal {
-    background-color: gray;
+    background-color: #A8A77A;
+    border-color: #A8A77A;
 }
-
+.normal:hover {
+    background-color: #8d8b6b;
+}
+.fire {
+    background-color: #EE8130;
+    border-color: #EE8130;
+}
+.fire:hover {
+    background-color: #b85d20;
+}
 .water {
-    background-color: blue;
+    background-color: #6390F0;
+    border-color: #6390F0;
 }
-
+.water:hover {
+    background-color: #4a6ec7;
+}
+.electric {
+    background-color: #F7D02C;
+    border-color: #F7D02C;
+}
+.electric:hover {
+    background-color: #c9ad22;
+}
 .grass {
-    background-color: green;
+    background-color: #7AC74C;
+    border-color: #7AC74C;
 }
-
+.grass:hover {
+    background-color: #5e9a3a;
+}
 .ice {
-    background-color: lightblue;
+    background-color: #96D9D6;
+    border-color: #96D9D6;
 }
-
+.ice:hover {
+    background-color: #74b5b2;
+}
+.fighting {
+    background-color: #C22E28;
+    border-color: #C22E28;
+}
+.fighting:hover {
+    background-color: #9b241f;
+}
 .poison {
-    background-color: purple;
+    background-color: #A33EA1;
+    border-color: #A33EA1;
 }
-
 .poison:hover {
-    background-color: rgb(97, 2, 97);
+    background-color: #802e7f;
+}
+.ground {
+    background-color: #E2BF65;
+    border-color: #E2BF65;
+}
+.ground:hover {
+    background-color: #c4a258;
+}
+.flying {
+    background-color: #A98FF3;
+    border-color: #A98FF3;
+}
+.flying:hover {
+    background-color: #8872d6;
+}
+.psychic {
+    background-color: #F95587;
+    border-color: #F95587;
+}
+.psychic:hover {
+    background-color: #c7446a;
+}
+.bug {
+    background-color: #A6B91A;
+    border-color: #A6B91A;
+}
+.bug:hover {
+    background-color: #879515;
+}
+.rock {
+    background-color: #B6A136;
+    border-color: #B6A136;
+}
+.rock:hover {
+    background-color: #97842c;
+}
+.ghost {
+    background-color: #735797;
+    border-color: #735797;
+}
+.ghost:hover {
+    background-color: #5b4578;
+}
+.dragon {
+    background-color: #6F35FC;
+    border-color: #6F35FC;
+}
+.dragon:hover {
+    background-color: #5629c4;
+}
+.dark {
+    background-color: #705746;
+    border-color: #705746;
+}
+.dark:hover {
+    background-color: #574338;
+}
+.steel {
+    background-color: #B7B7CE;
+    border-color: #B7B7CE;
+}
+.steel:hover {
+    background-color: #9292a4;
+}
+.fairy {
+    background-color: #D685AD;
+    border-color: #D685AD;
+}
+.fairy:hover {
+    background-color: #b56d90;
 }
